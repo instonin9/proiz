@@ -7,7 +7,6 @@
     <link rel="stylesheet" href="/style.css">
 </head>
 <body>
-    <!-- НАВИГАЦИЯ -->
     <nav>
         <a href="/">Главная</a>
         <a href="/register">Регистрация</a>
@@ -16,12 +15,9 @@
 
     <h1>📝 Регистрация</h1>
 
-    <!-- {{ERROR}} - сюда подставится сообщение об ошибке -->
     {{ERROR}}
 
-    <!-- ФОРМА РЕГИСТРАЦИИ -->
     <form action="/register" method="POST">
-        <!-- required - поле обязательно для заполнения -->
         <input type="text" name="full_name" placeholder="ФИО" required>
         <input type="tel" name="phone" placeholder="Телефон" required>
         <input type="email" name="email" placeholder="Email" required>
