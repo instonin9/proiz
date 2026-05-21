@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мои заявки | Мой Не Сам</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <nav>
+        <a href="/dashboard">Мои заявки</a>
+        <a href="/request/new">➕ Новая заявка</a>
+        <a href="/logout">Выход</a>
+    </nav>
+
+    <h1>📋 Мои заявки на уборку</h1>
+
+    {{SUCCESS}}
+
+    <!-- СЮДА ПОДСТАВИТСЯ СПИСОК ЗАЯВОК -->
+    {{REQUESTS_LIST}}
+
+    <a href="/request/new" class="btn">➕ Создать новую заявку</a>
+</body>
+</html>

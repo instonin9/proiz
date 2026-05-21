@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
+    <title>Регистрация | Мой Не Сам</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <!-- НАВИГАЦИЯ -->
+    <nav>
+        <a href="/">Главная</a>
+        <a href="/register">Регистрация</a>
+        <a href="/login">Вход</a>
+    </nav>
+
+    <h1>📝 Регистрация</h1>
+
+    <!-- {{ERROR}} - сюда подставится сообщение об ошибке -->
+    {{ERROR}}
+
+    <!-- ФОРМА РЕГИСТРАЦИИ -->
+    <form action="/register" method="POST">
+        <!-- required - поле обязательно для заполнения -->
+        <input type="text" name="full_name" placeholder="ФИО" required>
+        <input type="tel" name="phone" placeholder="Телефон" required>
+        <input type="email" name="email" placeholder="Email" required>
+        <input type="text" name="login" placeholder="Логин" required>
+        <input type="password" name="password" placeholder="Пароль" required>
+        <button type="submit">Зарегистрироваться</button>
+    </form>
+
+    <p style="text-align: center; margin-top: 16px;">
+        Уже есть аккаунт? <a href="/login">Войти</a>
+    </p>
+</body>
+</html>
